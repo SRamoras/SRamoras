@@ -1,4 +1,4 @@
-# 👋 Hi, I’m S1lva
+# 👋 Hi, I’m Diogo
 
 ###
 
@@ -13,7 +13,7 @@
 
 ###
 <h3>A <b>Full-Stack</b> developer from Portugal</h3>
-Highly motivated and skilled developer driven by a passion for problem-solving, designing efficient solutions, and fostering effective team collaboration.
+I build web apps with Next.js, React, TypeScript, Python and FastAPI.
 
 <h3 align="left">Main Languages and Tools</h3>
 <h4>Frontend</h4>
