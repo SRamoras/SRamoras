@@ -10,7 +10,6 @@
 
 I build web apps with **Next.js, React, TypeScript, Python and FastAPI**.
 
-- 🚀 Former Software Engineer Intern at **GroundUp** (San Francisco, remote)
 - 💼 Freelance web developer: building websites for local businesses
 - 🎓 Studying Web Development at ETIC Algarve
 - 📫 Open to new opportunities: [LinkedIn](https://www.linkedin.com/in/diogos1lva/) · [Portfolio](https://diogo-silva-portfolio.vercel.app/)
