@@ -25,7 +25,7 @@ I build web apps with **Next.js, React, TypeScript, Python and FastAPI**.
 #### Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgresql,mysql" height="40" />
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgresql,mysql,mongodb,redis" height="40" />
 </p>
 
 #### Infrastructure
